@@ -32,7 +32,7 @@ jobs:
     - name: Show Nixpkgs Version
       run: nix-instantiate --eval -E '(import <nixpkgs> {}).lib.version'
     - name: Set Up Cachix
-      uses: cachix/cachix-action@1eb2ef646ac0255473d23a5907ad7b04ce94065c
+      uses: cachix/cachix-action@f495f3ffa2f3810a92e5cc0abc2c5d6a2a07ec82
       if: ${{ matrix.cachixName != '<YOUR_CACHIX_NAME>' }}
       with:
         name: ${{ matrix.cachixName }}
