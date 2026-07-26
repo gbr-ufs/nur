@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1jzj8b8fhrd1disv9613gvb5xy9i8dxb9ffy3d24klgxgg2jbbdz";
-    aarch64-linux = "010i1w1m19gn67d2jl9kmv6280pxscb38b9jkw4s2mdwxrsmkn3y";
-    x86_64-darwin = "1x3dv06fp2pbhydszxx59inhg5mc33bya35alvij0v76w5jjnl4c";
-    aarch64-darwin = "0f8v236kia8mlaq40h991gk9cjv0l35dzlsipaz45pzkqgimiizm";
+    x86_64-linux = "0v5jx2na8n24w6kpdjrpzwivqqlpkb5pih3bkns6vfiw22mqnfql";
+    aarch64-linux = "05qsxfb30vdzn7ax12hl15zm3fisjr46mqv5hlc1q0sj1cjaggs0";
+    x86_64-darwin = "16gar289rm167s25havgnrd70fgmhsv5ksbm492l07ply5sm641v";
+    aarch64-darwin = "1pikyahyshyc9bvbp2cg7l1pbhrwi5f6n84qkvwzj0gx5fx15293";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.2/tubenoisseur_Linux_x86_64.tar.gz";
-    aarch64-linux = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.2/tubenoisseur_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.2/tubenoisseur_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.2/tubenoisseur_Darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.3/tubenoisseur_Linux_x86_64.tar.gz";
+    aarch64-linux = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.3/tubenoisseur_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.3/tubenoisseur_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/gbr-ufs/tubenoisseur/releases/download/1.0.3/tubenoisseur_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "tubenoisseur";
-  version = "1.0.2";
+  version = "1.0.3";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
